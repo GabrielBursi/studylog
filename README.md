@@ -46,6 +46,10 @@ Bem-vindo ao meu repositório de logs de estudo! Este espaço é dedicado a orga
 * ✅ [Fundamentos da Arquitetura de Software: uma Abordagem de Engenharia](https://www.amazon.com.br/dp/8550819859)
 * ✅ [Domain-driven Design Destilado](https://www.amazon.com.br/dp/8550821241)
 * ✅ [Arquitetura de Software: as Partes Difíceis: Análises Modernas de Trade-off Para Arquiteturas Distribuídas](https://www.amazon.com.br/dp/8550819840)
+* 📖 [O Engenheiro de Software com Mentalidade de Produto: Desenvolvendo software de alto impacto para seus usuários](https://www.amazon.com.br/dp/8575229982)
+* 📚 [Mapeamento da história do usuário](https://www.amazon.com.br/dp/8550819778)
+* 📚 [Storytelling de Domínio: um modo ágil, visual e colaborativo de criar softwares baseados em Domínio](https://www.amazon.com.br/dp/8550821195)
+* 📚 [Tidy First?: Minirrefatorações para um melhor design de software](https://www.amazon.com.br/dp/8575228994)
 
 ### `/projetos-pessoais`
 
